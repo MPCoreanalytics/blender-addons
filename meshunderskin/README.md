@@ -14,11 +14,11 @@ Thin walls are easy to miss on a scan or a model: the outside looks fine, and th
 
 | | |
 |---|---|
-| **Version** | 1.6.3 |
-| **Blender** | 4.2 LTS and newer (developed and tested on Windows with Blender 5.2) |
+| **Version** | 1.6.5 |
+| **Blender** | 4.2 LTS and newer (developed and tested on Windows with Blender 5.1, 5.2 LTS and 5.3) |
 | **Dependencies** | None. Uses only modules bundled with Blender |
 | **License** | GPL-3.0-or-later |
-| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com/l/MeshUnderskin) |
+| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com/l/MeshUnderskin) · Superhive |
 | **Family** | Works well after [MeshPharmacy](../meshpharmacy/): repair the scan first, then measure it |
 
 ---

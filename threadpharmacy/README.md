@@ -12,11 +12,11 @@ ThreadPharmacy finds the thread on the scan, measures its axis, diameter and pit
 
 | | |
 |---|---|
-| **Version** | 1.0.4 |
-| **Blender** | 4.2 LTS and newer (developed and tested on Windows with Blender 5.1 and 5.2 LTS; Linux and macOS are not tested) |
+| **Version** | 1.0.8 |
+| **Blender** | 4.2 LTS and newer (developed and tested on Windows with Blender 5.1, 5.2 LTS and 5.3; Linux and macOS are not tested) |
 | **Dependencies** | None. Uses only modules bundled with Blender |
 | **License** | GPL-3.0-or-later |
-| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com/l/threadpharmacy) |
+| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com/l/threadpharmacy) · Superhive |
 | **Family** | Sibling of [MeshPharmacy](../meshpharmacy/). Clean the scan first, then rebuild the threads |
 
 ---

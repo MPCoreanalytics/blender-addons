@@ -14,11 +14,11 @@ Scanned gears are noisy, worn and full of holes, and counting 132 teeth by hand 
 
 | | |
 |---|---|
-| **Version** | 0.8.0 |
-| **Blender** | 4.2 and newer (developed and tested on Windows with Blender 5.3) |
+| **Version** | 0.8.3 |
+| **Blender** | 4.2 and newer (developed and tested on Windows with Blender 5.1, 5.2 LTS and 5.3) |
 | **Dependencies** | None. Uses only modules bundled with Blender |
 | **License** | GPL-3.0-or-later |
-| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com) |
+| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com) · Superhive |
 | **Family** | Works well after [MeshPharmacy](../meshpharmacy/): repair the scan first, then read the gear |
 
 ---

@@ -8,15 +8,15 @@
 
 Raw scans are heavy and messy: millions of triangles, duplicate vertices, floating debris, shells hidden inside the part, open holes, broken topology. MeshPharmacy fixes all of that from one sidebar panel and tells you, in numbers, what it changed.
 
-**[Download the product guide (PDF, 6 pages)](docs/MeshPharmacy_Product_Guide.pdf)** · **[Get MeshPharmacy on Gumroad](https://mpcoreanalytics.gumroad.com/l/meshpharmacy)**
+**[Download the product guide (PDF, 8 pages)](docs/MeshPharmacy_Product_Guide.pdf)** · **[Get MeshPharmacy on Gumroad](https://mpcoreanalytics.gumroad.com/l/meshpharmacy)**
 
 | | |
 |---|---|
-| **Version** | 1.4.0 |
-| **Blender** | 4.2 LTS and newer |
+| **Version** | 1.4.3 |
+| **Blender** | 4.2 LTS and newer (developed and tested on Windows with Blender 5.1, 5.2 LTS and 5.3) |
 | **Dependencies** | None. Uses only modules bundled with Blender |
 | **License** | GPL-3.0-or-later |
-| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com/l/meshpharmacy) |
+| **Get it** | [Gumroad](https://mpcoreanalytics.gumroad.com/l/meshpharmacy) · Superhive |
 
 ---
 
