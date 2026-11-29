@@ -15,7 +15,7 @@ Before you cast a part or paint a batch, you want to know: how many kilograms of
 
 | | |
 |---|---|
-| **Version** | 2.0.5 |
+| **Version** | 2.0.6 |
 | **Blender** | 4.2 LTS and newer (developed and tested on Windows with Blender 5.1, 5.2 LTS and 5.3) |
 | **Dependencies** | None. Uses only modules bundled with Blender |
 | **License** | GPL-3.0-or-later |

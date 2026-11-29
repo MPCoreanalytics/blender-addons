@@ -14,7 +14,7 @@ Thin walls are easy to miss on a scan or a model: the outside looks fine, and th
 
 | | |
 |---|---|
-| **Version** | 1.6.5 |
+| **Version** | 1.6.6 |
 | **Blender** | 4.2 LTS and newer (developed and tested on Windows with Blender 5.1, 5.2 LTS and 5.3) |
 | **Dependencies** | None. Uses only modules bundled with Blender |
 | **License** | GPL-3.0-or-later |
@@ -41,7 +41,7 @@ Thin walls are easy to miss on a scan or a model: the outside looks fine, and th
 
 - **Non-destructive.** The cut is a modifier that Uncut removes. Reinforcement is always built on a copy.
 - **Plain numbers.** Section stats show thinnest, 1 % under, average and maximum thickness. "1 % under" is the thickness that only 1 % of the cut is thinner than, a more realistic minimum than a single noisy spot on a scan.
-- **Heavy scans.** Tested on a 2.9 M-triangle scan: section updates in about 50 ms.
+- **Heavy scans.** Tested on a 2.9 M-triangle scan: section updates in about 50 ms. Whole-object analysis and reinforcement run in a background process: Blender stays responsive, and Esc or Cancel stops them at any time.
 - **Needs a closed mesh.** Open or non-manifold meshes can still be measured, but the cut face may not close. Repair the scan first, for example with MeshPharmacy.
 
 ---
