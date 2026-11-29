@@ -17,8 +17,8 @@ This repository is the public home of the add-ons: one page per add-on with pict
 | **[MeshPharmacy](meshpharmacy/)** | Cleans, repairs, reduces and quad-remeshes dense scan meshes, and reports whether the result is watertight. | 1.4.3 |
 | **[ThreadPharmacy](threadpharmacy/)** | Finds threads on a scan and rebuilds them as clean metric, inch or pipe threads, with a fit for 3D printing. | 1.0.8 |
 | **[GearPharmacy](gearpharmacy/)** | Reads a scanned spur gear (tooth count, module or DP) and rebuilds it as a clean, printable gear. | 0.8.3 |
-| **[MeshUnderskin](meshunderskin/)** | Live section with a wall-thickness heatmap: finds thin walls and can add material on a copy. | 1.6.5 |
-| **[Meshure](meshure/)** | Volume, weight and cost of a model for casting (solid or hollow) and for paint or coating. | 2.0.5 |
+| **[MeshUnderskin](meshunderskin/)** | Live section with a wall-thickness heatmap: finds thin walls and can add material on a copy. | 1.6.6 |
+| **[Meshure](meshure/)** | Volume, weight and cost of a model for casting (solid or hollow) and for paint or coating. | 2.0.6 |
 | **[MeshButcher](meshbutcher/)** | Slices a model into sheet-material layers for CNC, with DXF for CAM, 3D bodies and a gluing guide. | 1.8.1 |
 
 All add-ons are sold on **Gumroad** and **Superhive**.
