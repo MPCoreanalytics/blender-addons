@@ -1,19 +1,19 @@
 # DatumPharmacy
 
-**Line up all your scans in one click.** Put three (or four) reference balls of different sizes next to the part, scan it from every side, import everything, select all, one click: the scans are aligned, the fixture is removed and the parts stand in a neat row. No balls? Use the 3-2-1 method on planes, cylinders, circles, lines or points of the scan.
+**Scan in. Square to X Y Z and zero.** A 3D scan comes out floating somewhere in space: tilted, turned, far from zero. DatumPharmacy puts it on X, Y, Z with all 6 degrees of freedom locked. Use three spheres of known size next to the part (many scans, one click), or click planes, cylinders, lines and points on the part itself (the 3-2-1 method, one scan, no extras).
 
 <p align="center">
-  <img src="images/datumpharmacy-hero.jpg" alt="DatumPharmacy: a scan aligned to X, Y, Z using the reference-ball fixture" width="70%">
+  <img src="images/datumpharmacy-hero.jpg" alt="DatumPharmacy: a scanned figurine on X, Y, Z with the sphere fixture next to it" width="80%">
 </p>
 
-> **Not a measuring or inspection tool.** DatumPharmacy is a helper that speeds up work with scans. Calculations and corrections can contain large errors; always check the results yourself.
+> **A helper for working with scans, not a measuring tool.** Check the results before you rely on them.
 
-**[Download the user guide (PDF, 9 pages)](docs/DatumPharmacy_User_Guide.pdf)** · **[Gumroad](https://mpcoreanalytics.gumroad.com)** · **[Superhive](https://superhivemarket.com/creators/mpcoreanalytics)**
+**[Download the user guide (PDF, 10 pages)](docs/DatumPharmacy_User_Guide.pdf)** · **[Gumroad](https://mpcoreanalytics.gumroad.com/l/datumpharmacy)** · **[Superhive](https://superhivemarket.com/creators/mpcoreanalytics)** · **[Videos on YouTube](https://www.youtube.com/@MPCoreAnalytics)**
 
 | | |
 |---|---|
-| **Version** | 1.12.3 |
-| **Blender** | 4.2 and newer (developed and tested on Windows) |
+| **Version** | 1.13.1 |
+| **Blender** | 4.2 LTS and newer. Tested on Windows in Blender 4.2, 4.3, 5.1, 5.2 LTS and 5.3, Vulkan and OpenGL |
 | **Dependencies** | None. Uses only modules bundled with Blender |
 | **License** | GPL-3.0-or-later |
 | **Family** | Clean the scans first with [MeshPharmacy](../meshpharmacy/) |
@@ -22,25 +22,43 @@
 
 ## Two methods, one simple panel
 
-**Sphere fixture.** Finds the reference balls automatically (multi-million-triangle scans in seconds, in the background, Esc to stop), or click them in the viewport when a scan is too rough. With 4 balls any 3 visible are enough.
+<p align="center">
+  <img src="images/datumpharmacy-before-after.jpg" alt="Before: scan as it comes from the scanner. After: on X, Y, Z" width="80%">
+</p>
 
-**3-2-1 datum.** Click a plane, a cylinder, a circle, a line or points on the scan and align the part to X, Y, Z and zero: boxes, turned parts, flanges.
+**1 · 3-2-1 on the part.** A few clicks on a flat face make a plane; also cylinders, circles, lines and points. Step 1 locks 3 directions, step 2 locks 2, step 3 locks 1, and the panel shows when 6 of 6 are locked. Put the zero exactly where you want it, for example the corner of a base.
+
+<p align="center">
+  <img src="images/datumpharmacy-3-2-1.jpg" alt="3-2-1: three steps lock six directions" width="80%">
+</p>
+
+**2 · Three spheres.** Type the three sphere sizes and click Auto Align. The spheres are found by themselves in the background (Esc stops it, Blender stays usable), each one is checked for size, roundness and coverage, and the scan lands on the spheres' X, Y, Z. Every scan made on the same fixture ends up in the same place.
+
+<p align="center">
+  <img src="images/datumpharmacy-spheres.jpg" alt="Three spheres found automatically, every sphere checked" width="80%">
+</p>
+
+## A fixture for under $10
+
+A 3D-printed L, three stainless steel spheres (Ø 30, 25 and 20 mm) and three hex bolts. Plain CNC-machined spheres from online shops are enough; no metrology spheres needed. STEP and STL of the fixture come with the add-on. You can also build your own: any rigid holder with three spheres of known, different sizes works. Enter the sizes once and save it as **My Rig**.
+
+<p align="center">
+  <img src="images/datumpharmacy-fixture.jpg" alt="Exploded view of the printed L fixture with spheres and bolts" width="80%">
+</p>
 
 ## Features
 
-- Aligns many scans at once into one shared frame; rotation and translation only, scans keep their real size
+- Aligns many scans at once; rotation and translation only, scans keep their real size
 - Works on copies: your original scans stay untouched
+- Removes the fixture and the table from every scan in one click (scan the empty fixture once)
 - Lays aligned scans out in a row, a grid or at your own offsets
-- Checks and corrects the scanner's scale error using the balls
-- Scan the empty fixture once and it is removed from every scan automatically
-- Save your fixture once ("My Rig") so every project lands in the same frame
-- Your own axes: X from ball A to B, Y toward C, origin on any ball
-- Millimeters or inches (inch ball sizes built in)
-- Viewport overlay: fitted balls, centers, axes and fit quality per scan
-- Printable L fixture included (STEP, STL and parametric source)
+- Scanner scale check from the known sphere sizes
+- Your own axes: X from sphere A to B, Y toward C, zero on any sphere
+- 3 or 4 spheres; millimetres or inches
+- Viewport overlay: fitted spheres, centres, axes and fit quality per scan
 
 <p align="center">
-  <img src="images/datumpharmacy-result.jpg" alt="DatumPharmacy: result in the viewport" width="40%">
+  <img src="images/datumpharmacy-many-scans.jpg" alt="Four scans, one X Y Z, laid out in a row" width="80%">
 </p>
 
 ---
