@@ -8,7 +8,7 @@
 
 > **A helper for working with scans, not a measuring tool.** Check the results before you rely on them.
 
-**[Download the user guide (PDF, 10 pages)](docs/DatumPharmacy_User_Guide.pdf)** · **[Gumroad](https://mpcoreanalytics.gumroad.com/l/datumpharmacy)** · **[Superhive](https://superhivemarket.com/creators/mpcoreanalytics)** · **[Videos on YouTube](https://www.youtube.com/@MPCoreAnalytics)**
+**[Download the user guide (PDF, 10 pages)](docs/DatumPharmacy_User_Guide.pdf)** · **[Gumroad](https://mpcoreanalytics.gumroad.com/l/datumpharmacy)** · **[Superhive](https://superhivemarket.com/creators/mpcoreanalytics)** · **[Video walkthrough](https://www.youtube.com/watch?v=muIkqppXoII)** · **[Short](https://www.youtube.com/shorts/aAr7Gcke8B8)**
 
 | | |
 |---|---|
