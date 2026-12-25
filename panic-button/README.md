@@ -1,6 +1,6 @@
 # Panic Button
 
-**One cute button that helps you find your way in Blender.** Free add-on.
+**One cute button that helps you find your way in Blender.**
 
 <p align="center">
   <img src="images/panic_button_mascot.gif" alt="Panic Button: click the mascot, fix the scene" width="45%">
@@ -15,7 +15,6 @@ It is a helper, not a modeling tool.
 | | |
 |---|---|
 | **Version** | 2.0.0 |
-| **Price** | Free |
 | **Blender** | 4.2 LTS and newer. Tested on Windows in Blender 4.2, 4.3, 5.1, 5.2 LTS and 5.3 |
 | **Dependencies** | None. Works offline; only Help opens your web browser |
 | **License** | GPL-3.0-or-later |
