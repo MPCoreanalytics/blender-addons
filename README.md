@@ -22,9 +22,11 @@ This repository is the public home of the add-ons: one page per add-on with pict
 | **[MeshButcher](meshbutcher/)** | Slices a model into sheet-material layers for CNC, with DXF for CAM, 3D bodies and a gluing guide. | 1.8.1 |
 | **[DatumPharmacy](datumpharmacy/)** | Puts scans on X, Y, Z and zero: three spheres on a low-cost fixture (many scans, one click) or the 3-2-1 method on the part. | 1.13.1 |
 | **[UmbraHora](umbrahora/)** | Generates a sundial computed for your exact location, ready for 3D printing or CNC. | 1.0.0 |
-| **[Panic Button](panic-button/)** | Free. One cute button that rescues a beginner's Blender scene and explains what it fixed. | 1.6.1 |
+| **[Scan2Gasket](scan2gasket/)** | Click a flat face on a scan and get a clean gasket or cord seal, ready to print (STL) or cut (DXF, SVG). | 1.1.0 |
+| **[BrailleSurface](braillesurface/)** | Raised braille labels in real size on flat and curved parts and on scans, ready for 3D printing. | 1.0.1 |
+| **[Panic Button](panic-button/)** | Free. One cute button that fixes a beginner's Blender scene, speaks CAD and explains each step. | 1.9.0 |
 
-**Coming soon:** [WeldPharmacy](weldpharmacy/) (realistic weld seams on parts and scans) · [Scan2Gasket](scan2gasket/) (gaskets that follow a scanned part)
+**Coming soon:** [WeldPharmacy](weldpharmacy/) (realistic weld seams on parts and scans)
 
 All paid add-ons are sold on **[Gumroad](https://mpcoreanalytics.gumroad.com)** and **[Superhive](https://superhivemarket.com/creators/mpcoreanalytics)**.
 
