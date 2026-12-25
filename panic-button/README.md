@@ -1,68 +1,82 @@
 # Panic Button
 
-**One cute button that fixes a beginner's scene and speaks CAD.** Free add-on.
+**One cute button that helps you find your way in Blender.** Free add-on.
 
 <p align="center">
   <img src="images/panic_button_mascot.gif" alt="Panic Button: click the mascot, fix the scene" width="45%">
 </p>
 
-Lost your model? View cut in half? Rounding uneven? A small mascot sits in the corner of the 3D Viewport and never interrupts you: a little number tells you how many things it can fix. Click it and a card with big icons opens. **Fix My Scene** repairs the usual mess in one click, and the other icons do the steps you know from CAD, made the Blender way.
+Lost your model? View cut in half? Which mode are you in, and why does the mouse feel wrong? A small mascot sits in the corner of the 3D Viewport and never interrupts you. Click it and a card with big icons opens. **Fix My Scene** repairs the usual mess in one click. The other icons start functions Blender already has and tell you what Blender calls them, where they are and which key does the same.
+
+It is a helper, not a modeling tool.
 
 **[Download the user guide (PDF, 12 pages)](docs/PanicButton_User_Guide.pdf)**
 
 | | |
 |---|---|
-| **Version** | 1.9.0 |
+| **Version** | 2.0.0 |
 | **Price** | Free |
 | **Blender** | 4.2 LTS and newer. Tested on Windows in Blender 4.2, 4.3, 5.1, 5.2 LTS and 5.3 |
-| **Dependencies** | None. Works offline |
+| **Dependencies** | None. Works offline; only Help opens your web browser |
 | **License** | GPL-3.0-or-later |
 
 ---
 
-## What the icons do
-
 <p align="center">
-  <img src="images/panic_button_card.jpg" alt="The icon card in Blender after a Fillet" width="80%">
+  <img src="images/panic_button_card.jpg" alt="The icon card in Blender" width="80%">
 </p>
+
+## Always on the card
 
 | Icon | What happens |
 |---|---|
 | **Fix My Scene** | Finds the lost model, repairs the view, scale, double points and inside-out faces. One Ctrl+Z takes it all back |
-| **Find** · **Reset** | Shows the whole model · makes the view look like in a fresh Blender |
-| **Center** · **Scale** | Brings the part to 0, 0, 0 · sets the scale to 1, the size stays |
-| **Move** · **Rotate** | The part follows the mouse. X, Y or Z keeps it straight, a number makes it exact |
-| **Origin** · **Edit** | Puts the orange dot in the center of mass · switches between the whole part and its points, edges and faces |
-| **Extrude** · **Fillet** · **Shell** · **Mirror** | The CAD steps you know |
-| **Cut** · **Join** | Uses one part to cut another, or makes one solid from two |
-| **Pattern** · **Measure** | Copies in a row, each one a part of its own · measures from point to point |
+| **Find** · **Reset** | Show the whole model · make the view look like in a fresh Blender |
+| **X-Ray** · **Measure** | See and select through the part · measure from point to point |
+| **Help** | Type a word, press Enter: its page of the official Blender Manual opens |
 
-## Type the number
+## Four tabs
 
-A small bar at the top says what is on now. Click a number, type, press Enter. **Done** or **Esc** brings you back, one step at a time.
+The green tab is the mode Blender is in. Each mode shows only the tools that make sense in it.
 
-<p align="center">
-  <img src="images/panic_button_bar.png" alt="The bar at the top of the view: Pattern, count 4, spacing 25 mm" width="60%">
-</p>
-
-## How do I…?
-
-Type *fillet*, *hole*, *revolve* or *section view* and see what Blender calls it, where it is and, for the common ones, a button that does it. Typing mistakes are fine.
+| Tab | What you work with | Icons |
+|---|---|---|
+| **Object** | the whole part | Move, Rotate, Scale, Center, Origin, Smooth |
+| **Edit** | its points, edges and faces | Points, Edges, Faces, Move, Rotate |
+| **Sculpt** | the surface, like clay | Blender's own brushes Smooth, Grab and Draw |
+| **Setup** | units and mouse | mm, cm, m, inch · mouse like in Blender, Fusion or SolidWorks · orbit around the view or the selected part |
 
 <p align="center">
-  <img src="images/panic_button_search.png" alt="Search with your own words: chamfre finds Chamfer, in Blender Bevel" width="40%">
+  <img src="images/panic_button_tab_sculpt.png" alt="Sculpt tab with the brushes Smooth, Grab and Draw" width="48%">
 </p>
 
-## Features
+A dimmed icon cannot work yet. Hover over it and it tells you what to do first. While something is on, a small bar at the top says what it is. **Done** or **Esc** brings you back.
 
-- Teaches Blender while it helps: each step shows its Blender name, its place in the menus and its shortcut
-- **Like CAD** in one click: orbit around the part, zoom to the mouse, millimeters
-- Laptop switches: no numpad, no middle mouse button
-- Typing mistakes such as 1000000 are refused with a hint what fits
-- No pop-ups; follows your light or dark Blender theme; the mascot can be hidden
+<p align="center">
+  <img src="images/panic_button_bar.png" alt="The bar at the top of the view in Edit Mode" width="60%">
+</p>
+
+## Help
+
+Type *extrude*, *fillet*, *hole* or *loop cut* and press Enter. The page about it opens from the official Blender Manual, for your Blender version. CAD words and typing mistakes are fine.
+
+<p align="center">
+  <img src="images/panic_button_search.png" alt="Help: fillet is called Bevel in Blender" width="40%">
+</p>
+
+## Units and mouse
+
+- **mm** in a new scene sets Length to Millimeters and Unit Scale to 0.001 (cm: 0.01). If you already have a part and units were
+  never set, it asks first. If they were set, only the reading changes and the part stays as big as it is.
+- **Fusion**: middle button moves the view, Shift + middle turns it. **SolidWorks**: middle turns, Ctrl + middle moves.
+  One click on **Blender** brings the normal buttons back.
+
+<p align="center">
+  <img src="images/panic_button_tab_setup.png" alt="Setup tab: units, mouse and orbit" width="48%">
+</p>
 
 It works with polygon meshes. It does not open STEP files and does not make sketches with constraints.
 
 ---
 
-Part of the [Mirosław Pałucki Blender add-ons](../) family · Documentation © 2026 Mirosław Pałucki, [CC BY-NC-ND 4.0](../LICENSE)
+Part of the [Mirosław Pałucki Blender add-ons](../) family · Fusion is a trademark of Autodesk, SolidWorks of Dassault Systèmes; this add-on is not connected with them · Documentation © 2026 Mirosław Pałucki, [CC BY-NC-ND 4.0](../LICENSE)
