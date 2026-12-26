@@ -24,6 +24,7 @@ This repository is the public home of the add-ons: one page per add-on with pict
 | **[UmbraHora](umbrahora/)** | Generates a sundial computed for your exact location, ready for 3D printing or CNC. | 1.0.0 |
 | **[Scan2Gasket](scan2gasket/)** | Click a flat face on a scan and get a clean gasket or cord seal, ready to print (STL) or cut (DXF, SVG). | 1.1.0 |
 | **[BrailleSurface](braillesurface/)** | Raised braille labels in real size on flat and curved parts and on scans, ready for 3D printing. | 1.0.1 |
+| **[TimberPharmacy](timberpharmacy/)** | Turns any mesh or scan into solid wood cut from a virtual log: 10 species, aging and texture baking, no UVs needed. | 1.0.1 |
 | **[Panic Button](panic-button/)** | One cute button that fixes a beginner's Blender scene, explains Object, Edit and Sculpt Mode, and sets units and mouse like in CAD. | 2.0.0 |
 
 **Coming soon:** [WeldPharmacy](weldpharmacy/) (realistic weld seams on parts and scans)
