@@ -27,7 +27,7 @@ This repository is the public home of the add-ons: one page per add-on with pict
 | **[TimberPharmacy](timberpharmacy/)** | Turns any mesh or scan into solid wood cut from a virtual log: 10 species, aging and texture baking, no UVs needed. | 1.0.1 |
 | **[Panic Button](panic-button/)** | One cute button that fixes a beginner's Blender scene, explains Object, Edit and Sculpt Mode, and sets units and mouse like in CAD. | 2.0.0 |
 
-**Coming soon:** [WeldPharmacy](weldpharmacy/) (realistic weld seams on parts and scans)
+**Coming soon:** [Scan2Mold](scan2mold/) (casting molds for 3D printing from a mesh or scan) and [WeldPharmacy](weldpharmacy/) (realistic weld seams on parts and scans)
 
 All paid add-ons are sold on **[Gumroad](https://mpcoreanalytics.gumroad.com)** and **[Superhive](https://superhivemarket.com/creators/mpcoreanalytics)**.
 
