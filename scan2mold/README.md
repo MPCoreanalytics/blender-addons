@@ -84,7 +84,7 @@ A round wall in two or three pieces on a flat base, held by screws and pins, or 
 - Large scans: the view works on a light copy, long steps show a progress bar, Esc stops them
 - Shrinkage in percent, for all directions or for each one
 - All settings can be saved to a file and loaded again
-- Millimeters or inches everywhere, with metric or inch bolts and cords
+- Millimeters or inches in the panel and the amounts, with metric or inch bolts and cords (STL files are always in mm)
 - Your part is never changed
 
 The mold comes apart along flat planes: a part with deep undercuts needs soft silicone or three parts, and some shapes cannot be cast this way. One mold is made for one body; no mold or box is longer than 1000 mm in any direction. Pictures show artificial demo models.
