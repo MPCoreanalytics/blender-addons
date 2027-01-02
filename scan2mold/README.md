@@ -6,7 +6,7 @@
   <img src="images/scan2mold-hero.jpg" alt="Scan2Mold: a mold for a demo mug pulled apart, base with core, two sides and funnel" width="90%">
 </p>
 
-**Coming soon to the stores.** &nbsp; **[Download the user guide (PDF, 17 pages)](docs/Scan2Mold_User_Guide.pdf)**
+**Coming soon to the stores.** &nbsp; **[Download the user guide (PDF, 18 pages)](docs/Scan2Mold_User_Guide.pdf)**
 
 > **Important:** Scan2Mold is a hobby tool. It is not intended for food, medical or safety-critical use. You are responsible for choosing the materials and for checking that the mold or box is tight before you pour. The author accepts no liability for molds or casts made with this tool or any resulting damage. Note: For visual mesh estimation only. Not for exact metrology.
 
@@ -20,26 +20,25 @@
 
 ---
 
-## A mold in four steps
+## A mold in three steps
 
-**Part → Split → Mold → Export.**
+**Split → Mold → Export.**
 
-**1 · Part.** Check the size, type the shrinkage of your casting material and press **Find Parting Plane**.
+**1 · Split.** Pick the kind of mold by its picture. The add-on finds the parting plane or axis; you move it until the red is gone.
 
-**2 · Split.** Pick the kind of mold by its picture, then move the cut until the red is gone.
+**2 · Mold.** A shell with a flange or a plain block, a groove for a silicone cord, pins, bolt holes and a funnel, and the shrinkage of your casting material. **Make Mold** works in the background with a progress bar; Esc stops it.
 
-**3 · Mold.** A shell with a flange or a plain block, a groove for a silicone cord, pins, bolt holes and a funnel. **Make Mold** works in the background with a progress bar; Esc stops it.
-
-**4 · Export.** The panel says how much material to mix and saves the STL files, 1:1 in millimeters, lying the right way for the printer.
+**3 · Export.** The panel says how much material to mix and saves the STL files, 1:1 in millimeters, lying the right way for the printer.
 
 ## Kinds of mold
 
 <p align="center">
-  <img src="images/scan2mold-kinds.jpg" alt="The list of mold kinds as pictures and a mold in three parts" width="80%">
+  <img src="images/scan2mold-kinds.jpg" alt="The list of mold kinds as pictures and a demo column in a mold of four parts" width="80%">
 </p>
 
 - **Two parts**, one flat plane
 - **Three parts**: 3 × 120°, or one half and two quarters (180 / 90 / 90)
+- **Four parts**: 4 × 90°, for a part at least 30 mm across and up to 2000 mm
 - **Sides + Base and Core**: for cups, mugs, bells and buckets
 - **Silicone Box**: a printed round box to pour a soft mold around the part
 
@@ -51,13 +50,21 @@
 
 The add-on finds a good parting plane, then you drag it with handles in the view or type the numbers. Green comes out of the mold, yellow rubs, red is an undercut. Optional **Taper** opens upright walls so that a stiff cast does not jam.
 
+## Four parts for columns and figures
+
+<p align="center">
+  <img src="images/scan2mold-four.jpg" alt="A demo column with its capital, the closed mold of four parts and one quarter" width="80%">
+</p>
+
+For a larger part with detail on every side. Every joint has its own cord, and the screws of the flanges, which meet at a right angle, are kept clear of each other.
+
 ## Cups, mugs and bells: a base with a core
 
 <p align="center">
   <img src="images/scan2mold-base-core.jpg" alt="A demo mug, the base with its core and one side of the mold" width="80%">
 </p>
 
-The base carries a core that goes into the opening, and two or three sides close around it. One ring of cord seals the base all around. The core narrows a little towards its tip so that the cast lets go of it, and it can be hollow to save filament.
+The base carries a core that goes into the opening, and two to four sides close around it. One ring of cord seals the base all around. The core narrows a little towards its tip so that the cast lets go of it, and it can be hollow to save filament.
 
 ## A silicone cord seals the joint
 
@@ -73,7 +80,7 @@ The groove takes a 6 or 4 mm cord (1/4 or 5/32 in), or your own size. It is in o
   <img src="images/scan2mold-box.jpg" alt="A demo gear in the printed box, and the two pours of silicone pulled apart" width="80%">
 </p>
 
-A round wall in two or three pieces on a flat base, held by screws and pins, or by clips and rubber bands. **Show the Silicone** draws the two pours and says how much each one takes.
+A round wall in two to four pieces on a flat base, held by screws and pins, or by clips and rubber bands. **Show the Silicone** draws the two pours and says how much each one takes.
 
 ## Features
 
@@ -87,7 +94,7 @@ A round wall in two or three pieces on a flat base, held by screws and pins, or 
 - Millimeters or inches in the panel and the amounts, with metric or inch bolts and cords (STL files are always in mm)
 - Your part is never changed
 
-The mold comes apart along flat planes: a part with deep undercuts needs soft silicone or three parts, and some shapes cannot be cast this way. One mold is made for one body; no mold or box is longer than 1000 mm in any direction. Pictures show artificial demo models.
+The mold comes apart along flat planes: a part with deep undercuts needs soft silicone or more parts, and some shapes cannot be cast this way. One mold is made for one body. The add-on is made for parts up to 1000 mm; a larger one is built too, with a note in the panel (a printed mold of four parts stops at 2000 mm). A very large mold can take many minutes and several GB of memory. Pictures show artificial demo models.
 
 ---
 
